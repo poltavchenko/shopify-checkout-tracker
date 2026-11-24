@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Shopify checkout hijack: what is known"
-lede: "Since about 10 October 2026, some Shopify stores sent shoppers to fake checkout pages after they clicked Checkout. According to independent researchers, Shopify's own checkout was not broken: the code ran on the storefront through third-party apps."
+lede: "In October 2026, some Shopify stores sent shoppers to fake payment pages. Researchers traced reported redirects to code running on storefronts through third-party apps before the genuine checkout."
 lang: en
 slug: home
 permalink: /
@@ -10,7 +10,7 @@ alt: /uk/
 
 <div class="cards-grid"><a class="card" href="{{ '/tracker/' | relative_url }}"><h3>Tracker</h3><p>Apps, reported episodes and platform updates, each with a date and a source.</p></a><a class="card" href="{{ '/faq/' | relative_url }}"><h3>FAQ</h3><p>What happened, what Shopify has done, what to do if you find something.</p></a><a class="card" href="{{ '/checklist/' | relative_url }}"><h3>Self-check</h3><p>A 15-20 minute checklist for your own store. Safe actions only.</p></a></div>
 
-[HeyApps catalog]({{ '/apps/' | relative_url }}): {{ site.data.heyapps.counts.delisted }} delisted and {{ site.data.heyapps.counts.recovered }} listed-again apps in a dated snapshot. Availability and incident evidence are separate.
+[HeyApps catalog]({{ '/apps/' | relative_url }}): {{ site.data.heyapps.counts.delisted }} delisted and {{ site.data.heyapps.counts.recovered }} listed-again apps in the snapshot from {{ site.data.heyapps.captured_local }}. Availability and incident evidence are separate.
 
 ## Statuses
 

@@ -71,7 +71,11 @@ Check with the vendor first. Swym's 20 Oct FAQ says pausing access does not dele
 <details markdown="1">
 <summary>What has Shopify done?</summary>
 
-On 15 Oct it released a security check for app developers. On 20 Oct it published "Securing your app, together" for developers, marked Action required. It also says Shopify will tighten the boundaries for storefront app code and raise App Store security requirements. On 14 Nov Shopify said public apps calling the Admin API must enable an IP allowlist by 20 Nov at 11:59 PM ET; otherwise new installs are blocked and the app is delisted, while existing installs keep working. This rule alone does not establish an incident. Sources: [15 Oct](https://shopify.dev/changelog/blog/build-more-secure-apps-with-shopify-s-ai-toolkit-security-check), [20 Oct](https://shopify.dev/changelog/blog/securing-your-app-together), [14 Nov](https://shopify.dev/changelog/blog/app-security-updates-thank-you-plus-what-s-required-next).
+In October Shopify published a [security check for app developers](https://shopify.dev/changelog/blog/build-more-secure-apps-with-shopify-s-ai-toolkit-security-check) and [new security guidance](https://shopify.dev/changelog/blog/securing-your-app-together).
+
+On 19 Nov 2026, Shopify announced network access declarations for public apps and custom apps installed outside the developer’s organization that run code on the online store. For public apps in scope, Shopify says it will reject deploys and App Store submissions from 1 Dec 2026, then delist apps without declarations and block new installs from 1 Jan 2027. Existing installs keep working. [Shopify changelog](https://shopify.dev/changelog/posts/network-access-declarations-are-now-required-for-apps-that-run-on-the-online-store)
+
+From 20 Nov 2026, Shopify’s IP allowlist rule applies to public apps that call the Admin API. Apps without an allowlist are delisted, blocked from new installs and flagged in Settings > Apps. Existing installs keep working. Shopify’s rule explains a possible reason for delisting. This tracker has no app-by-app attribution for those removals. [Shopify App Security](https://shopify.dev/docs/apps/build/security)
 
 </details>
 <details markdown="1">
@@ -80,6 +84,8 @@ On 15 Oct it released a security check for app developers. On 20 Oct it publishe
 Not by itself. Shopify’s 23 Oct update says links to sites it identifies as malicious are blocked, suspicious sites may trigger confirmation, and other sites open directly. The message alone does not establish a hack or prove the destination is safe. Store domains and their subdomains in Shopify admin, its checkout, Shopify pages and popular social networks are excluded.
 
 Investigate when it names an unfamiliar website or appears on a button that should keep shoppers on your store, such as Add to cart or Checkout. Review recently installed or updated apps and your theme code. Contact Shopify Support with the page, the destination and a screenshot. Shopify says link protection is on for all online stores; independent coverage and any link to the checkout incident remain unverified. Sources: [Shopify changelog](https://changelog.shopify.com/posts/new-protection-against-unexpected-redirects), [Shopify Help Center](https://help.shopify.com/en/manual/online-store/menus-and-links/leave-store-confirmation).
+
+Shopify documents **Online Store > Preferences > Trusted domains** for external sites you know and trust. A trusted domain includes its subdomains. A confirmation can still appear if the browser does not indicate that the customer followed a link from your store. [Shopify Help Center](https://help.shopify.com/en/manual/online-store/menus-and-links/leave-store-confirmation#manage-trusted-domains)
 
 </details>
 

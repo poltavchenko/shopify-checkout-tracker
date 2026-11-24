@@ -25,6 +25,8 @@ Two notes for this test:
 - Shopify’s 23 Oct update says it blocks links to sites it identifies as malicious and may ask for confirmation for suspicious sites. The message alone does not establish a hack or prove the destination is safe. If it names an unfamiliar site or appears on Add to cart or Checkout, go back, review recent apps and theme code, and contact Shopify Support. Shopify says protection is on for all online stores; independent coverage and a link to the incident remain unverified. [Shopify changelog](https://changelog.shopify.com/posts/new-protection-against-unexpected-redirects), [Shopify Help Center](https://help.shopify.com/en/manual/online-store/menus-and-links/leave-store-confirmation).
 - Test in a real browser. Fetching HTML does not execute storefront JavaScript or test a click on Checkout. A clean HTML scan is not a runtime checkout test.
 
+For expected links to an external partner, the [Shopify Help Center](https://help.shopify.com/en/manual/online-store/menus-and-links/leave-store-confirmation#manage-trusted-domains) documents **Online Store > Preferences > Trusted domains**. Investigate unexpected links before adding any domain.
+
 ## 2. Apps (5 min)
 
 - [ ] **Settings > Apps and sales channels**: list every installed app. Compare with the [tracker]({{ '/tracker/' | relative_url }}).

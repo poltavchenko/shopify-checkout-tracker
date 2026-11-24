@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Перехоплення checkout у Shopify: що відомо"
-lede: "Приблизно з 10.10.2026 у частині магазинів Shopify покупців після кліку на Checkout перенаправляли на підроблені сторінки оплати. За даними незалежних дослідників, власний checkout Shopify не зламаний: код працював на вітрині через сторонні застосунки."
+lede: "У жовтні 2026 року частина магазинів Shopify перенаправляла покупців на підроблені сторінки оплати. У досліджених випадках сторонні застосунки запускали код перенаправлення на вітрині до переходу на справжній checkout."
 lang: uk
 slug: home
 permalink: /uk/
@@ -10,7 +10,7 @@ alt: /
 
 <div class="cards-grid"><a class="card" href="{{ '/uk/tracker/' | relative_url }}"><h3>Трекер</h3><p>Застосунки, повідомлення про інциденти й оновлення платформи, дата і джерело в кожному рядку.</p></a><a class="card" href="{{ '/uk/faq/' | relative_url }}"><h3>FAQ</h3><p>Що сталося, що зробив Shopify, що робити, якщо щось знайшли.</p></a><a class="card" href="{{ '/uk/checklist/' | relative_url }}"><h3>Самоперевірка</h3><p>Чекліст на 15-20 хвилин для власного магазину. Лише безпечні дії.</p></a></div>
 
-[Каталог HeyApps]({{ '/uk/apps/' | relative_url }}): {{ site.data.heyapps.counts.delisted }} знятих і {{ site.data.heyapps.counts.recovered }} повернених застосунків у датованому знімку. Доступність і докази інциденту є різними даними.
+[Каталог HeyApps]({{ '/uk/apps/' | relative_url }}): {{ site.data.heyapps.counts.delisted }} знятих і {{ site.data.heyapps.counts.recovered }} повернених застосунків у знімку від {{ site.data.heyapps.captured_local }}. Доступність і докази інциденту є різними даними.
 
 ## Статуси
 

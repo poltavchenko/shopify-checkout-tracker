@@ -177,6 +177,12 @@
      "en": "HeyApps reports the app listed again; Shopify's listing offers installation. Listing again does not establish security.",
      "uk": "HeyApps повідомляє про повернення застосунку до каталогу; сторінка Shopify пропонує встановлення. Повернення до каталогу не підтверджує безпеку.",
      "source": "https://heyapps.dev/apps/delisted?view=recovered"
+    },
+    {
+     "date": "2026-11-06",
+     "en": "At 08:04 UTC Swym announced that the listing returned, existing merchant access was active and new installations were opening gradually.",
+     "uk": "О 08:04 UTC Swym повідомив про повернення застосунку, доступ для наявних мерчантів і поетапне відкриття нових встановлень.",
+     "source": "https://status.getswym.com/"
     }
    ],
    "id": "swym-wishlist-plus"
@@ -221,6 +227,12 @@
      "en": "Lauren-Qikify: the July incident was resolved by August and is not part of the October wave. Roman Zipp updated the entry to mark it resolved.",
      "uk": "Lauren-Qikify: липневий інцидент вирішено до серпня, він не є частиною жовтневої хвилі. Roman Zipp оновив позначку на «вирішено».",
      "source": "https://romanzipp.com/blog/shopify-hit-with-phishing-attack"
+    },
+    {
+     "date": "2026-10-21",
+     "en": "Qikify’s follow-up says the July incident was fixed the same day and closed with Shopify in August. The vendor states that its apps were not involved in the October checkout attacks.",
+     "uk": "У публікації 21.10 Qikify повідомляє, що виправив липневий інцидент того ж дня і закрив його разом із Shopify у серпні. За заявою Qikify, його застосунки не причетні до жовтневих атак на checkout.",
+     "source": "https://qikify.com/blogs/all-articles/what-july-security-incident-taught-us"
     }
    ],
    "id": "qikify"
@@ -297,6 +309,18 @@
      "en": "Source access check: the incident-notice URL returns 404. This entry retains the previously published vendor report dated 8 October.",
      "uk": "Перевірка доступності джерела: URL звіту про інцидент віддає 404. Запис зберігає раніше опублікований звіт вендора від 8 жовтня.",
      "source": "https://orichi.crisp.help/en/article/malicious-code-served-to-storefronts-through-oc-quantity-breaks-limit-ep2drz/"
+    },
+    {
+     "date": "2026-11-14",
+     "en": "HeyApps records another delisting on 14 Nov. The reason is unverified.",
+     "uk": "HeyApps зафіксував повторне зняття 14.11. Причину не встановлено.",
+     "source": "https://heyapps.dev/apps/quantity-break-limit-purchase"
+    },
+    {
+     "date": "2026-11-24",
+     "en": "The Shopify App Store marks the app unavailable. We rechecked the historical October vendor notice and it still returns 404.",
+     "uk": "Shopify App Store позначає застосунок недоступним. Під час повторної перевірки історичне жовтневе повідомлення вендора досі повертало 404.",
+     "source": "https://apps.shopify.com/quantity-break-limit-purchase"
     }
    ],
    "id": "orichi"
@@ -745,10 +769,10 @@
     "verified": true
    },
    "email": {
-    "value": null,
-    "source": null,
-    "checked": "2026-11-04",
-    "verified": null
+    "value": "support@triplewhale.com",
+    "source": "https://www.triplewhale.com/blog/ios-27-tracking",
+    "checked": "2026-11-24",
+    "verified": true
    },
    "description": {
     "en": "An ecommerce analytics and attribution platform with a tracking pixel.",
@@ -822,6 +846,18 @@
      "date": "2026-11-18",
      "en": "Shopify App Store says the app is not currently available (checked 18 Nov). It does not give a reason; availability does not establish a compromise.",
      "uk": "Shopify App Store показує, що застосунок недоступний (перевірено 18.11). Причину не вказано; доступність не доводить зламу.",
+     "source": "https://apps.shopify.com/triplewhale-1"
+    },
+    {
+     "date": "2026-11-20",
+     "en": "Beyond the Basket reports that Triple Whale’s public statement describes unauthorized access detected on 31 Oct and contained on 1 Nov. According to the report, Triple Whale completed its investigation with external specialists and notified affected parties. The original X post returned HTTP 403 when checked on 24 Nov. The public reporting does not establish the affected data or merchant count across customers, or a link to checkout redirects.",
+     "uk": "За переказом Beyond the Basket, у публічній заяві Triple Whale повідомив про несанкціонований доступ, виявлений 31.10 і локалізований 01.11. За повідомленням видання, компанія завершила розслідування із зовнішніми фахівцями та сповістила постраждалих. Оригінал допису в X повернув HTTP 403 під час перевірки 24.11. Масштаб для інших мерчантів, склад даних і зв’язок із підміною checkout не встановлено.",
+     "source": "https://beyondthebasket.co.uk/triple-whale-confirms-breach-of-internal-systems-with-uk-brand-sneak-energy-among-those-affected/"
+    },
+    {
+     "date": "2026-11-24",
+     "en": "The app remains unavailable on the Shopify App Store. The listing gives no reason.",
+     "uk": "Застосунок досі недоступний у Shopify App Store. Сторінка не пояснює причину.",
      "source": "https://apps.shopify.com/triplewhale-1"
     }
    ],

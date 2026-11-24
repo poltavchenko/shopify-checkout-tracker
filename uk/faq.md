@@ -71,7 +71,11 @@ alt: /faq/
 <details markdown="1">
 <summary>Що зробив Shopify?</summary>
 
-15.10 випустив перевірку безпеки для розробників застосунків, 20.10 опублікував для них "Securing your app, together" з позначкою Action required. Там також сказано, що Shopify звузить межі коду застосунків на вітрині і підніме вимоги App Store. 14.11 Shopify повідомив, що публічні застосунки з Admin API мають увімкнути список дозволених IP до 20.11 о 23:59 ET; інакше нові встановлення заблокують, а застосунок знімуть з App Store, хоча наявні встановлення працюватимуть. Саме правило не доводить інцидент. Джерела: [15.10](https://shopify.dev/changelog/blog/build-more-secure-apps-with-shopify-s-ai-toolkit-security-check), [20.10](https://shopify.dev/changelog/blog/securing-your-app-together), [14.11](https://shopify.dev/changelog/blog/app-security-updates-thank-you-plus-what-s-required-next).
+У жовтні Shopify випустив [перевірку безпеки для розробників](https://shopify.dev/changelog/blog/build-more-secure-apps-with-shopify-s-ai-toolkit-security-check) і [нові рекомендації](https://shopify.dev/changelog/blog/securing-your-app-together).
+
+19.11.2026 Shopify оголосив вимогу задекларувати мережевий доступ для публічних і кастомних застосунків, які виконують код на вітрині. Для кастомних застосунків вимога стосується встановлень поза організацією розробника. Для публічних застосунків без декларації Shopify планує відхиляти розгортання і подання в App Store з 01.12.2026, а з 01.01.2027 знімати їх та блокувати нові встановлення. Наявні встановлення працюватимуть. [Shopify changelog](https://shopify.dev/changelog/posts/network-access-declarations-are-now-required-for-apps-that-run-on-the-online-store)
+
+Із 20.11.2026 правило Shopify вимагає перелік дозволених IP-адрес для публічних застосунків, які використовують Admin API. Без цього переліку Shopify знімає їх з App Store, блокує нові встановлення і позначає в Settings > Apps. Наявні встановлення працюють. Це одна з можливих причин зняття. Причину для окремих застосунків трекер не встановлює. [Shopify App Security](https://shopify.dev/docs/apps/build/security)
 
 </details>
 <details markdown="1">
@@ -80,6 +84,8 @@ alt: /faq/
 Саме по собі ні. За оновленням Shopify від 23.10, посилання на визначені ним шкідливі сайти блокуються, підозрілі сайти можуть викликати підтвердження, інші відкриваються прямо. Саме вікно не доводить злам або безпеку сайту призначення. Винятки включають домени магазину та їхні піддомени в адмінці, checkout, сторінки Shopify і популярні соцмережі.
 
 Перевірте випадки, коли вікно називає незнайомий сайт або з’являється на кнопці, яка має лишати покупця в магазині, наприклад «Додати в кошик» чи Checkout. Перегляньте нещодавно встановлені або оновлені застосунки та код теми. Напишіть у Shopify Support, додайте сторінку, названий сайт і скриншот. Shopify каже, що захист увімкнено для всіх онлайн-магазинів; незалежно охоплення і зв’язок з інцидентом не перевірені. Джерела: [Shopify changelog](https://changelog.shopify.com/posts/new-protection-against-unexpected-redirects), [довідка Shopify](https://help.shopify.com/en/manual/online-store/menus-and-links/leave-store-confirmation).
+
+Shopify описує **Online Store > Preferences > Trusted domains** для відомих вам зовнішніх сайтів. Запис охоплює і піддомени. Підтвердження може з’явитися, якщо браузер не показує, що покупець перейшов за посиланням із вашого магазину. [Довідка Shopify](https://help.shopify.com/en/manual/online-store/menus-and-links/leave-store-confirmation#manage-trusted-domains)
 
 </details>
 
