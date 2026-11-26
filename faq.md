@@ -77,6 +77,8 @@ On 19 Nov 2026, Shopify announced network access declarations for public apps an
 
 From 20 Nov 2026, Shopify’s IP allowlist rule applies to public apps that call the Admin API. Apps without an allowlist are delisted, blocked from new installs and flagged in Settings > Apps. Existing installs keep working. Shopify’s rule explains a possible reason for delisting. This tracker has no app-by-app attribution for those removals. [Shopify App Security](https://shopify.dev/docs/apps/build/security)
 
+Shopify lists a separate 1 Jan 2027 deadline for public apps that still use non-expiring offline access tokens. It says those apps will be delisted and blocked from new installs. Existing installs will keep working at that stage. [Shopify App Security calendar](https://shopify.dev/docs/apps/build/security#timeline)
+
 </details>
 <details markdown="1">
 <summary>My store asks "Are you sure you want to leave?" on an external link. Was my store hacked?</summary>

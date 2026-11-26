@@ -77,6 +77,8 @@ alt: /faq/
 
 Із 20.11.2026 правило Shopify вимагає перелік дозволених IP-адрес для публічних застосунків, які використовують Admin API. Без цього переліку Shopify знімає їх з App Store, блокує нові встановлення і позначає в Settings > Apps. Наявні встановлення працюють. Це одна з можливих причин зняття. Причину для окремих застосунків трекер не встановлює. [Shopify App Security](https://shopify.dev/docs/apps/build/security)
 
+Окремий строк Shopify, 01.01.2027, стосується публічних застосунків із безстроковими офлайн-токенами. За календарем Shopify, такі застосунки знімуть з App Store і заблокують нові встановлення. Наявні встановлення на цьому етапі працюватимуть. [Календар Shopify App Security](https://shopify.dev/docs/apps/build/security#timeline)
+
 </details>
 <details markdown="1">
 <summary>Магазин питає «Are you sure you want to leave?» при кліку на зовнішнє посилання. Мене зламали?</summary>

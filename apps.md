@@ -8,6 +8,6 @@ permalink: /apps/
 alt: /uk/apps/
 ---
 
-**Source check on 24 Nov 2026.** The [live HeyApps list](https://heyapps.dev/apps/delisted) showed 4,465 delisted apps at 11:18 Bratislava time. The four public sorts yielded 1,403 unique rows. The table below shows our last complete snapshot from 18 Nov.
+**Source check on 26 Nov 2026.** At 14:58 Bratislava time, HeyApps reported [7,392 delisted apps](https://heyapps.dev/apps/delisted) and [554 listed again](https://heyapps.dev/apps/delisted?view=recovered). The public interface exposed 1,406 unique delisted apps across four sorts and 400 listed-again apps. The table below shows the last complete snapshot of 1,151 apps from 18 Nov.
 
 {% include apps-catalog.html %}

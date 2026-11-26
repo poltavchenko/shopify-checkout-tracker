@@ -183,6 +183,12 @@
      "en": "At 08:04 UTC Swym announced that the listing returned, existing merchant access was active and new installations were opening gradually.",
      "uk": "О 08:04 UTC Swym повідомив про повернення застосунку, доступ для наявних мерчантів і поетапне відкриття нових встановлень.",
      "source": "https://status.getswym.com/"
+    },
+    {
+     "date": "2026-11-26",
+     "en": "The Shopify App Store listing offered installation when checked.",
+     "uk": "Під час перевірки картка в Shopify App Store пропонувала встановлення.",
+     "source": "https://apps.shopify.com/swym-relay"
     }
    ],
    "id": "swym-wishlist-plus"
@@ -317,7 +323,7 @@
      "source": "https://heyapps.dev/apps/quantity-break-limit-purchase"
     },
     {
-     "date": "2026-11-24",
+     "date": "2026-11-26",
      "en": "The Shopify App Store marks the app unavailable. We rechecked the historical October vendor notice and it still returns 404.",
      "uk": "Shopify App Store позначає застосунок недоступним. Під час повторної перевірки історичне жовтневе повідомлення вендора досі повертало 404.",
      "source": "https://apps.shopify.com/quantity-break-limit-purchase"
@@ -838,8 +844,8 @@
     },
     {
      "date": "2026-11-12",
-     "en": "Geek Native reports that Sneak Energy notified customers of access to contact details and total spend in Triple Whale systems between 30 Oct and 1 Nov; the merchant did not know if data was copied. This is a report of a customer notice, not a public vendor statement.",
-     "uk": "Geek Native повідомляє, що Sneak Energy сповістив покупців про доступ до контактних даних і загальної суми витрат у системах Triple Whale з 30.10 до 01.11; мерчант не знав, чи скопіювали дані. Це переказ повідомлення покупцям, а не публічна заява вендора.",
+     "en": "Geek Native quotes Sneak Energy’s 12 Nov customer notice about unauthorized access to systems holding the merchant’s data between 30 Oct and 1 Nov. The notice lists customer names, email addresses, phone numbers, mailing addresses and total spend. Sneak Energy said the access did not include payment details, order details or passwords. It did not know whether data was copied. The notice describes Sneak Energy’s customers.",
+     "uk": "Geek Native цитує повідомлення Sneak Energy покупцям від 12.11 про несанкціонований доступ до систем із даними мерчанта з 30.10 до 01.11. У повідомленні названо імена покупців, email, телефони, поштові адреси та загальну суму витрат. За словами Sneak Energy, доступ не охоплював платіжні дані, деталі замовлень і паролі. Мерчант не знав, чи скопіювали дані. Повідомлення стосується покупців Sneak Energy.",
      "source": "https://www.geeknative.com/244332/dungeons-dragons-partner-sneak-energy-reports-customer-data-breach-starting-on-launch-day/"
     },
     {
@@ -850,12 +856,12 @@
     },
     {
      "date": "2026-11-20",
-     "en": "Beyond the Basket reports that Triple Whale’s public statement describes unauthorized access detected on 31 Oct and contained on 1 Nov. According to the report, Triple Whale completed its investigation with external specialists and notified affected parties. The original X post returned HTTP 403 when checked on 24 Nov. The public reporting does not establish the affected data or merchant count across customers, or a link to checkout redirects.",
-     "uk": "За переказом Beyond the Basket, у публічній заяві Triple Whale повідомив про несанкціонований доступ, виявлений 31.10 і локалізований 01.11. За повідомленням видання, компанія завершила розслідування із зовнішніми фахівцями та сповістила постраждалих. Оригінал допису в X повернув HTTP 403 під час перевірки 24.11. Масштаб для інших мерчантів, склад даних і зв’язок із підміною checkout не встановлено.",
+     "en": "Beyond the Basket reports that Triple Whale’s public statement describes unauthorized access detected on 31 Oct and contained on 1 Nov. According to the report, Triple Whale completed its investigation with external specialists and notified affected parties. The original X post remained inaccessible at the 26 Nov check. The public reporting does not establish the affected data or merchant count across customers, or a link to checkout redirects.",
+     "uk": "За переказом Beyond the Basket, у публічній заяві Triple Whale повідомив про несанкціонований доступ, виявлений 31.10 і локалізований 01.11. За повідомленням видання, компанія завершила розслідування із зовнішніми фахівцями та сповістила постраждалих. Оригінал допису в X залишався недоступним під час перевірки 26.11. Масштаб для інших мерчантів, склад даних і зв’язок із підміною checkout не встановлено.",
      "source": "https://beyondthebasket.co.uk/triple-whale-confirms-breach-of-internal-systems-with-uk-brand-sneak-energy-among-those-affected/"
     },
     {
-     "date": "2026-11-24",
+     "date": "2026-11-26",
      "en": "The app remains unavailable on the Shopify App Store. The listing gives no reason.",
      "uk": "Застосунок досі недоступний у Shopify App Store. Сторінка не пояснює причину.",
      "source": "https://apps.shopify.com/triplewhale-1"
