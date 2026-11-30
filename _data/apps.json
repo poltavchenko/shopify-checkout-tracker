@@ -25,6 +25,12 @@
    },
    "timeline": [
     {
+     "date": "2026-10-08",
+     "en": "HulkApps dates the incident to 8–10 Oct. It says some shoppers may have been redirected to a fake checkout and Shopify briefly disabled the theme extension. The developer reports removing the code.",
+     "uk": "HulkApps датує інцидент 08–10.10. За звітом, частина покупців могла потрапити на підроблений checkout, а Shopify тимчасово вимкнув розширення теми. Вендор повідомляє, що видалив код.",
+     "source": "https://www.hulkapps.com/blogs/topics/hulk-product-options-security-incident-october-2026"
+    },
+    {
      "date": "2026-10-10",
      "en": "Vendor: unauthorized configurations in the theme extension redirected some checkouts.",
      "uk": "Вендор: несанкціоновані налаштування в theme extension перенаправляли частину переходів на checkout.",
@@ -47,6 +53,12 @@
      "en": "HeyApps reports the app listed again on 28 Oct. This does not establish security.",
      "uk": "HeyApps повідомляє про повернення застосунку 28.10. Це не є доказом безпеки.",
      "source": "https://heyapps.dev/apps/delisted?view=recovered"
+    },
+    {
+     "date": "2026-10-29",
+     "en": "HulkApps reports that Shopify relisted the app on 29 Oct after reviewing the incident and security testing. The dated HeyApps snapshot records 28 Oct.",
+     "uk": "HulkApps повідомляє, що Shopify повернув застосунок 29.10 після перевірки інциденту та результатів тестування безпеки. У датованому знімку HeyApps стоїть 28.10.",
+     "source": "https://www.hulkapps.com/blogs/topics/hulk-product-options-security-incident-october-2026"
     }
    ],
    "id": "hulk-product-options"
@@ -85,6 +97,12 @@
      "en": "Delisted from the App Store (per HeyApps).",
      "uk": "Знято з App Store (за HeyApps).",
      "source": "https://heyapps.dev/apps/delisted?sort=reviews"
+    },
+    {
+     "date": "2026-10-16",
+     "en": "Logbase confirmed to iTnews that Australian retailer WAGD was affected on 13 Oct. WAGD’s owner said a shopper was redirected to a fake checkout. Whether the shopper entered payment details remains unknown.",
+     "uk": "Logbase підтвердила iTnews, що 13.10 постраждав австралійський магазин WAGD. Власниця повідомила, що покупця перенаправило на підроблений checkout. Чи вводив покупець платіжні дані, невідомо.",
+     "source": "https://www.itnews.com.au/news/shopify-tells-australian-store-to-stay-shut-after-hijacked-extensions-divert-shoppers-629693"
     },
     {
      "date": "2026-10-26",
@@ -293,8 +311,8 @@
    "description": {
     "en": "Quantity discount campaigns for Shopify storefronts.",
     "uk": "Кампанії кількісних знижок для вітрин Shopify.",
-    "source": "https://orichi.crisp.help/en/article/malicious-code-served-to-storefronts-through-oc-quantity-breaks-limit-ep2drz/",
-    "checked": "2026-10-21",
+    "source": "https://orichi.info/shopify-checkout-hijacking/",
+    "checked": "2026-11-30",
     "verified": true
    },
    "timeline": [
@@ -315,6 +333,12 @@
      "en": "Source access check: the incident-notice URL returns 404. This entry retains the previously published vendor report dated 8 October.",
      "uk": "Перевірка доступності джерела: URL звіту про інцидент віддає 404. Запис зберігає раніше опублікований звіт вендора від 8 жовтня.",
      "source": "https://orichi.crisp.help/en/article/malicious-code-served-to-storefronts-through-oc-quantity-breaks-limit-ep2drz/"
+    },
+    {
+     "date": "2026-10-26",
+     "en": "An accessible account on Orichi’s site confirms the 11 Sep redirect before checkout, removal of the code that day and relisting on 8 Oct. It refers to the original incident report, whose link was unavailable when checked on 26 Nov.",
+     "uk": "Доступний матеріал на сайті Orichi підтверджує перенаправлення перед checkout 11.09, видалення коду того самого дня і повернення застосунку 08.10. Він посилається на первинний звіт, який був недоступний під час перевірки 26.11.",
+     "source": "https://orichi.info/shopify-checkout-hijacking/"
     },
     {
      "date": "2026-11-14",
@@ -865,9 +889,71 @@
      "en": "The app remains unavailable on the Shopify App Store. The listing gives no reason.",
      "uk": "Застосунок досі недоступний у Shopify App Store. Сторінка не пояснює причину.",
      "source": "https://apps.shopify.com/triplewhale-1"
+    },
+    {
+     "date": "2026-11-27",
+     "en": "Alessi says Triple Whale reported unauthorized access on 30 Oct. Contact details, order counts and total spend may have been exposed. Alessi was still determining which customers were affected. The notice describes an incident at its analytics provider.",
+     "uk": "Alessi повідомила, що, за даними Triple Whale, несанкціонований доступ стався 30.10. Під ризиком були контактні дані, кількість замовлень і загальні витрати. Alessi ще з’ясовувала, яких покупців зачепив інцидент. Сповіщення описує інцидент у постачальника аналітики.",
+     "source": "https://alessi.com/pages/important-personal-data-security-notice-read-more"
+    },
+    {
+     "date": "2026-11-27",
+     "en": "objcts.io says data it sent to Triple Whale was in the incident scope and may have leaked. It sent 80,802 records, which could include contact details, purchase counts and total spend. It was still investigating how many customers’ data actually leaked. It says it had never sent payment information or passwords to Triple Whale.",
+     "uk": "За повідомленням objcts.io, дані, передані Triple Whale, увійшли до зони впливу й могли витекти. Магазин передав 80 802 записи, які могли містити контакти, кількість покупок і загальні витрати. Магазин ще з’ясовував, чиї дані фактично витекли. За його словами, платіжну інформацію й паролі сервісу не передавали.",
+     "source": "https://objcts.io/pages/news-security-notice"
     }
    ],
    "id": "triple-whale"
+  },
+  "fast-bundle": {
+   "name": "Fast Bundle",
+   "status": "ok",
+   "developer": {
+    "value": "Fast Bundle",
+    "source": "https://apps.shopify.com/fast-bundle-product-bundles",
+    "checked": "2026-11-30",
+    "verified": true
+   },
+   "email": {
+    "value": "",
+    "source": null,
+    "checked": "2026-11-30",
+    "verified": false
+   },
+   "description": {
+    "en": "Product bundle and upsell app for Shopify.",
+    "uk": "Застосунок Shopify для комплектів товарів і додаткових продажів.",
+    "source": "https://apps.shopify.com/fast-bundle-product-bundles",
+    "checked": "2026-11-30",
+    "verified": true
+   },
+   "timeline": [
+    {
+     "date": "2026-07-17",
+     "en": "Fast Bundle detected a security attack at 16:21 UTC. It says Shopify temporarily removed the listing and deactivated the app for existing users. The public report leaves any link to checkout redirects or other incidents unverified.",
+     "uk": "Fast Bundle виявила атаку о 16:21 UTC. За повідомленням вендора, Shopify тимчасово зняв застосунок і деактивував його для наявних користувачів. Зв’язок із підмінами checkout або іншими атаками не встановлено.",
+     "source": "https://fastbundle.co/updates-on-security-attack/"
+    },
+    {
+     "date": "2026-07-20",
+     "en": "The developer’s investigation and testing found no evidence of access to store or shopper data.",
+     "uk": "За даними розробника, розслідування й тестування не виявили ознак доступу до даних магазинів чи покупців.",
+     "source": "https://fastbundle.co/updates-on-security-attack/"
+    },
+    {
+     "date": "2026-07-30",
+     "en": "The developer reported that installation resumed through the direct App Store link.",
+     "uk": "Розробник повідомив про відновлення встановлення за прямим посиланням в App Store.",
+     "source": "https://fastbundle.co/updates-on-security-attack/"
+    },
+    {
+     "date": "2026-08-03",
+     "en": "The developer reported that the app was fully visible again in Shopify App Store search.",
+     "uk": "Розробник повідомив, що застосунок знову доступний у пошуку Shopify App Store.",
+     "source": "https://fastbundle.co/updates-on-security-attack/"
+    }
+   ],
+   "id": "fast-bundle"
   }
  }
 }

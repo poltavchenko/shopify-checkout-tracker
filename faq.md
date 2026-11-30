@@ -34,7 +34,7 @@ In confirmed cases, through an app's settings: a field like "custom JS" that the
 <details markdown="1">
 <summary>Which apps have confirmed an incident?</summary>
 
-For the October checkout redirects: Hulk Product Options, Selleasy and Swym Wishlist Plus. Qikify (July) and Orichi (September) published separate earlier incident reports. Aftersell reported a separate October incident and said it did not involve phishing. See the [tracker]({{ '/tracker/' | relative_url }}) for the full list and statuses.
+For the October checkout redirects: Hulk Product Options, Selleasy and Swym Wishlist Plus. Qikify and [Fast Bundle](https://fastbundle.co/updates-on-security-attack/) published separate July incident reports. Orichi reported a separate September incident. Aftersell reported a separate October incident and said it did not involve phishing. See the [tracker]({{ '/tracker/' | relative_url }}) for the full list and statuses.
 
 </details>
 

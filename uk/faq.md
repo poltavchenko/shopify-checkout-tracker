@@ -34,7 +34,7 @@ alt: /faq/
 <details markdown="1">
 <summary>Які застосунки підтвердили інцидент?</summary>
 
-Щодо жовтневих перенаправлень на фальшивий checkout: Hulk Product Options, Selleasy і Swym Wishlist Plus. Qikify (липень) та Orichi (вересень) опублікували звіти про окремі попередні інциденти. Aftersell повідомив про окремий жовтневий інцидент і заявив, що фішингу не було. Повний список зі статусами дивіться в [трекері]({{ '/uk/tracker/' | relative_url }}).
+Щодо жовтневих перенаправлень на фальшивий checkout: Hulk Product Options, Selleasy і Swym Wishlist Plus. Qikify та [Fast Bundle](https://fastbundle.co/updates-on-security-attack/) опублікували звіти про окремі липневі інциденти. Orichi повідомила про окремий випадок у вересні. Aftersell повідомив про окремий жовтневий інцидент і заявив, що фішингу не було. Повний список зі статусами дивіться в [трекері]({{ '/uk/tracker/' | relative_url }}).
 
 </details>
 
