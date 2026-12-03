@@ -4,8 +4,8 @@ lang: en
 repo: "poltavchenko/shopify-checkout-tracker"
 baseurl: "/shopify-checkout-tracker"
 issues_url: "https://github.com/poltavchenko/shopify-checkout-tracker/issues"
-updated_en: "30 Nov 2026, 11:23 (Europe/Bratislava, UTC+1)"
-updated_uk: "30.11.2026, 11:23 (Europe/Bratislava, UTC+1)"
+updated_en: "03 Dec 2026, 10:13 (Europe/Bratislava, UTC+1)"
+updated_uk: "03.12.2026, 10:13 (Europe/Bratislava, UTC+1)"
 markdown: kramdown
 kramdown:
   input: GFM

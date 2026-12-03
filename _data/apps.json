@@ -351,6 +351,12 @@
      "en": "The Shopify App Store marks the app unavailable. We rechecked the historical October vendor notice and it still returns 404.",
      "uk": "Shopify App Store позначає застосунок недоступним. Під час повторної перевірки історичне жовтневе повідомлення вендора досі повертало 404.",
      "source": "https://apps.shopify.com/quantity-break-limit-purchase"
+    },
+    {
+     "date": "2026-12-03",
+     "en": "The Shopify App Store still listed the app as unavailable.",
+     "uk": "Shopify App Store досі показував, що застосунок недоступний.",
+     "source": "https://apps.shopify.com/quantity-break-limit-purchase"
     }
    ],
    "id": "orichi"
@@ -463,6 +469,18 @@
      "en": "Vendor status: popups and embedded forms restored at 20:28 UTC (16:28 EDT). No security finding in the notice.",
      "uk": "Статус вендора: поп-апи та вбудовані форми відновлено о 20:28 UTC (16:28 EDT). Повідомлення не містить висновку про безпеку.",
      "source": "https://status.privy.com"
+    },
+    {
+     "date": "2026-12-01",
+     "en": "HeyApps records Privy listed again on 1 Dec.",
+     "uk": "HeyApps датує повернення Privy 01.12.",
+     "source": "https://heyapps.dev/apps/delisted?view=recovered"
+    },
+    {
+     "date": "2026-12-03",
+     "en": "The Shopify App Store listing offered installation when checked.",
+     "uk": "Під час перевірки картка Shopify App Store пропонувала встановлення.",
+     "source": "https://apps.shopify.com/privy"
     }
    ],
    "id": "privy"
@@ -607,6 +625,12 @@
      "en": "At 23:24 UTC a merchant called the app \"swathe king\" and said the redirect code was inside it. The app identity and incident attribution are unconfirmed.",
      "uk": "О 23:24 UTC мерчант назвав застосунок \"swathe king\" і написав, що код редиректу був у ньому. Ідентичність застосунку та причетність до інциденту не підтверджені.",
      "source": "https://www.reddit.com/r/shopify/comments/1x8m5d8/comment/phlefr5/"
+    },
+    {
+     "date": "2026-10-25",
+     "en": "In its updated notice, Barefoot Junkie says StarApps confirmed that malicious code was added to the store’s Swatch King settings on 17 Oct and later removed. The store did not know whether shoppers entered personal or payment details. This notice concerns Barefoot Junkie’s store.",
+     "uk": "В оновленому сповіщенні Barefoot Junkie пише, що StarApps підтвердила додавання шкідливого коду в налаштування Swatch King магазину 17.10 та його подальше видалення. Магазин не встановив, чи вводили покупці особисті або платіжні дані. Це повідомлення стосується магазину Barefoot Junkie.",
+     "source": "https://www.vibrams.co.uk/pages/important-security-notice"
     },
     {
      "date": "2026-11-06",
@@ -901,6 +925,12 @@
      "en": "objcts.io says data it sent to Triple Whale was in the incident scope and may have leaked. It sent 80,802 records, which could include contact details, purchase counts and total spend. It was still investigating how many customers’ data actually leaked. It says it had never sent payment information or passwords to Triple Whale.",
      "uk": "За повідомленням objcts.io, дані, передані Triple Whale, увійшли до зони впливу й могли витекти. Магазин передав 80 802 записи, які могли містити контакти, кількість покупок і загальні витрати. Магазин ще з’ясовував, чиї дані фактично витекли. За його словами, платіжну інформацію й паролі сервісу не передавали.",
      "source": "https://objcts.io/pages/news-security-notice"
+    },
+    {
+     "date": "2026-12-03",
+     "en": "The Shopify App Store still listed the app as unavailable.",
+     "uk": "Shopify App Store досі показував, що застосунок недоступний.",
+     "source": "https://apps.shopify.com/triplewhale-1"
     }
    ],
    "id": "triple-whale"
